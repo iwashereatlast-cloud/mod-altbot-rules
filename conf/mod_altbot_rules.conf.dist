@@ -1,0 +1,15 @@
+##################################################
+# MOD-ALTBOT-RULES CONFIGURATION FILE            #
+##################################################
+
+# mod-altbot-rules: standalone AzerothCore module that extends mod-playerbots
+# without touching its sources. It subclasses playerbots' Strategy/Action
+# classes and only acts on bots whose master is a real player
+# (IsRealPlayer(botAI->GetMaster())).
+
+####################################################################################################
+
+# Master switch for the module.
+#   0 - module inert (no strategy/action applied, .altbot commands reject)
+#   1 - module active
+AltbotRules.Enabled = 1
